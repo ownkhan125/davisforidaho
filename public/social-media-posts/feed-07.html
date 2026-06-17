@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Davis for Idaho · Feed 07 · Stats Triptych</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{--bg:#f5f1e8;--evergreen:#1f3a2e;--evergreen-soft:#2d5240;--ink:#14201a;--ink-soft:#2a3631;--rust:#b8623b;--rust-soft:#d18b69;--fd:'Fraunces',Georgia,serif;--fs:'Inter',system-ui,sans-serif}
+  html,body{width:100%;height:100%;background:var(--evergreen);color:var(--bg);font-family:var(--fs);overflow:hidden;-webkit-font-smoothing:antialiased}
+  .canvas{position:relative;width:100vw;height:100vh;overflow:hidden;background:
+    radial-gradient(ellipse at 50% 0%, rgba(245,241,232,0.05), transparent 55%),
+    radial-gradient(ellipse at 50% 100%, rgba(184,98,59,0.08), transparent 55%),
+    var(--evergreen)}
+  .top{position:absolute;top:5.5vmin;left:5.5vmin;right:5.5vmin;display:flex;justify-content:space-between;align-items:center;font-size:1.3vmin;letter-spacing:0.3em;text-transform:uppercase;color:rgba(245,241,232,0.78);font-weight:500}
+  .top .l{display:inline-flex;align-items:center;gap:1.4vmin}
+  .top .l span{width:3.6vmin;height:1px;background:var(--rust-soft)}
+  .top .r{color:rgba(245,241,232,0.5)}
+  .title{position:absolute;top:11vmin;left:5.5vmin;right:5.5vmin}
+  .title h2{font-family:var(--fd);font-weight:400;font-size:7vmin;line-height:0.96;letter-spacing:-0.035em;color:var(--bg);max-width:80%}
+  .title h2 .ev{color:var(--rust-soft)}
+  .title h2 .dot{color:var(--rust-soft)}
+  /* triptych */
+  .triptych{position:absolute;left:5.5vmin;right:5.5vmin;top:32vmin;bottom:18vmin;display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:rgba(245,241,232,0.18)}
+  .col{background:var(--evergreen);padding:5vmin 3.5vmin;display:flex;flex-direction:column;justify-content:space-between;position:relative}
+  .col:hover{background:var(--evergreen-soft)}
+  .col .roman{font-family:var(--fd);font-weight:400;font-size:1.5vmin;letter-spacing:0.32em;color:var(--rust-soft);text-transform:uppercase}
+  .col .stat{font-family:var(--fd);font-weight:400;line-height:0.86;letter-spacing:-0.045em;color:var(--bg);text-align:left}
+  .col .stat.big{font-size:22vmin}
+  .col .stat.med{font-size:14vmin;letter-spacing:-0.02em}
+  .col .stat.alt{font-size:16vmin}
+  .col .stat .plus{font-size:0.6em;color:var(--rust-soft);vertical-align:0.5em}
+  .col .label{font-family:var(--fs);font-size:1.4vmin;letter-spacing:0.28em;text-transform:uppercase;color:rgba(245,241,232,0.72);font-weight:500;line-height:1.6;max-width:18ch}
+  .col .label .em{color:var(--bg)}
+  /* the bottom row */
+  .foot{position:absolute;left:5.5vmin;right:5.5vmin;bottom:5vmin;display:flex;justify-content:space-between;align-items:center;font-size:1.2vmin;letter-spacing:0.3em;text-transform:uppercase;color:rgba(245,241,232,0.55);font-weight:500;border-top:1px solid rgba(245,241,232,0.18);padding-top:3vmin}
+  .foot .brand{color:var(--bg)}
+  .foot .brand .dot{color:var(--rust-soft)}
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="top">
+      <span class="l"><span></span>The record</span>
+      <span class="r">By the Numbers</span>
+    </div>
+    <div class="title">
+      <h2>A career built<br/>in the <span class="ev">courtroom</span><span class="dot">.</span></h2>
+    </div>
+
+    <div class="triptych">
+      <div class="col">
+        <span class="roman">I</span>
+        <div class="stat big">10<span class="plus">+</span></div>
+        <div class="label">Years practicing<br/><span class="em">in Idaho courts</span></div>
+      </div>
+      <div class="col">
+        <span class="roman">II</span>
+        <div class="stat med">USMC</div>
+        <div class="label">United States<br/><span class="em">Marine Corps</span></div>
+      </div>
+      <div class="col">
+        <span class="roman">III</span>
+        <div class="stat alt">9<sup style="font-size:0.4em;font-family:var(--fd);font-weight:400;vertical-align:0.45em">th</sup></div>
+        <div class="label">Circuit appellate<br/><span class="em">arguments filed</span></div>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span class="brand">Davis<span class="dot">.</span> for Idaho</span>
+      <span>Lorem · 4th District · 2026</span>
+    </div>
+  </div>
+</body>
+</html>

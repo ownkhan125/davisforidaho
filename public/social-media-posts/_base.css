@@ -1,0 +1,23 @@
+/* Shared design tokens — referenced for documentation only.
+   Individual creatives inline their own styles so each HTML file
+   is fully self-contained and renders identically when embedded. */
+:root {
+  --bg: #f5f1e8;
+  --bg-deep: #ece6d5;
+  --surface: #ffffff;
+  --ink: #14201a;
+  --ink-soft: #2a3631;
+  --ink-muted: #5c6862;
+  --ink-faint: #8a948e;
+  --evergreen: #1f3a2e;
+  --evergreen-soft: #2d5240;
+  --evergreen-tint: #d6dfd9;
+  --rust: #b8623b;
+  --rust-soft: #d18b69;
+  --rust-tint: #f1dccc;
+  --border: #d6cdb6;
+  --border-soft: #e6dfca;
+  --border-strong: #b8ae90;
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}

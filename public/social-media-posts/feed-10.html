@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Davis for Idaho · Feed 10 · For Idaho</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{--bg:#f5f1e8;--ink:#14201a;--evergreen:#1f3a2e;--rust:#b8623b;--rust-soft:#d18b69;--fd:'Fraunces',Georgia,serif;--fs:'Inter',system-ui,sans-serif}
+  html,body{width:100%;height:100%;background:var(--ink);color:var(--bg);font-family:var(--fs);overflow:hidden;-webkit-font-smoothing:antialiased}
+  .canvas{position:relative;width:100vw;height:100vh;overflow:hidden;background:var(--ink)}
+  .bg{position:absolute;inset:0}
+  .bg img{width:100%;height:100%;object-fit:cover;object-position:center 65%;filter:saturate(0.65) contrast(1.05)}
+  .overlay{position:absolute;inset:0;background:
+    linear-gradient(180deg, rgba(20,32,26,0.7) 0%, rgba(20,32,26,0.55) 25%, rgba(20,32,26,0.75) 55%, rgba(20,32,26,0.85) 85%, rgba(20,32,26,0.95) 100%),
+    radial-gradient(ellipse 55% 38% at 50% 50%, rgba(20,32,26,0.55) 30%, transparent 75%)}
+  .green-wash{position:absolute;inset:0;background:linear-gradient(160deg, rgba(31,58,46,0.55) 0%, rgba(31,58,46,0.35) 50%, rgba(31,58,46,0.65) 100%);mix-blend-mode:multiply}
+  /* corner ticks */
+  .tick{position:absolute;width:4vmin;height:4vmin;border-color:rgba(245,241,232,0.45);border-style:solid;border-width:0}
+  .tick.tl{top:5vmin;left:5vmin;border-top-width:1px;border-left-width:1px}
+  .tick.tr{top:5vmin;right:5vmin;border-top-width:1px;border-right-width:1px}
+  .tick.bl{bottom:5vmin;left:5vmin;border-bottom-width:1px;border-left-width:1px}
+  .tick.br{bottom:5vmin;right:5vmin;border-bottom-width:1px;border-right-width:1px}
+  /* top */
+  .top{position:absolute;top:7.5vmin;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:1.8vmin;font-size:1.3vmin;letter-spacing:0.4em;text-transform:uppercase;color:rgba(245,241,232,0.85);font-weight:500}
+  .top span.dash{width:5vmin;height:1px;background:var(--rust-soft)}
+  /* center */
+  .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 8vmin}
+  .center .pre{font-size:1.4vmin;letter-spacing:0.5em;text-transform:uppercase;color:rgba(245,241,232,0.7);font-weight:500;margin-bottom:3vmin}
+  .center h1{font-family:var(--fd);font-weight:300;font-size:22vmin;line-height:0.86;letter-spacing:-0.04em;color:var(--bg);text-shadow:0 4px 30px rgba(0,0,0,0.3)}
+  .center h1 .ev{color:var(--rust-soft)}
+  .center h1 .dot{color:var(--rust-soft)}
+  .center .sub{margin-top:4vmin;font-family:var(--fd);font-style:italic;font-weight:300;font-size:3vmin;letter-spacing:-0.005em;color:rgba(245,241,232,0.85);max-width:80%}
+  /* bottom */
+  .bottom{position:absolute;bottom:8vmin;left:5.5vmin;right:5.5vmin;display:flex;justify-content:space-between;align-items:flex-end;color:rgba(245,241,232,0.85)}
+  .bottom .l{display:flex;flex-direction:column;gap:0.8vmin}
+  .bottom .l .lbl{font-size:1.1vmin;letter-spacing:0.34em;text-transform:uppercase;color:rgba(245,241,232,0.6);font-weight:500}
+  .bottom .l .v{font-family:var(--fd);font-weight:500;font-size:2.6vmin;color:var(--bg);letter-spacing:-0.005em}
+  .bottom .l .v .dot{color:var(--rust-soft)}
+  .bottom .r{text-align:right;font-size:1.1vmin;letter-spacing:0.34em;text-transform:uppercase;color:rgba(245,241,232,0.6);font-weight:500;line-height:1.7}
+  .bottom .r .y{color:var(--rust-soft);font-family:var(--fd);text-transform:none;font-size:2vmin;letter-spacing:-0.005em}
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="bg"><img src="https://picsum.photos/seed/idaho-mountains-davis-hero/1300/1300" alt=""/></div>
+    <div class="green-wash"></div>
+    <div class="overlay"></div>
+
+    <div class="tick tl"></div><div class="tick tr"></div>
+    <div class="tick bl"></div><div class="tick br"></div>
+
+    <div class="top">
+      <span class="dash"></span>
+      <span>A Campaign for the Bench</span>
+      <span class="dash"></span>
+    </div>
+
+    <div class="center">
+      <div class="pre">Lorem · Ipsum · Dolor</div>
+      <h1>For <span class="ev">Idaho</span><span class="dot">.</span></h1>
+      <p class="sub">Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </div>
+
+    <div class="bottom">
+      <div class="l">
+        <span class="lbl">Candidate</span>
+        <span class="v">Marcus Davis<span class="dot">.</span></span>
+      </div>
+      <div class="r">
+        General Election<br/>
+        <span class="y">May 19, 2026</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

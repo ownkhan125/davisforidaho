@@ -12,6 +12,7 @@ const LINKS = [
   { label: "About", href: "/about" },
   { label: "Events", href: "/events" },
   { label: "News", href: "/news" },
+  { label: "Posts", href: "/social-media-posts" },
   { label: "Volunteer", href: "/volunteer" },
   { label: "Donate", href: "/donate" },
   { label: "Ask Davis", href: "/ask" },

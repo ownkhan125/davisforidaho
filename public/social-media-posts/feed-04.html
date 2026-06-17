@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Davis for Idaho · Feed 04 · Four Principles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{--bg:#f5f1e8;--evergreen:#1f3a2e;--evergreen-soft:#2d5240;--evergreen-tint:#d6dfd9;--ink:#14201a;--rust:#b8623b;--rust-soft:#d18b69;--fd:'Fraunces',Georgia,serif;--fs:'Inter',system-ui,sans-serif}
+  html,body{width:100%;height:100%;background:var(--evergreen);color:var(--bg);font-family:var(--fs);overflow:hidden;-webkit-font-smoothing:antialiased}
+  .canvas{position:relative;width:100vw;height:100vh;overflow:hidden;background:
+    radial-gradient(ellipse at 50% 0%, rgba(245,241,232,0.06), transparent 50%),
+    radial-gradient(ellipse at 50% 100%, rgba(184,98,59,0.08), transparent 55%),
+    var(--evergreen)}
+  /* Diagonal stripes very faint */
+  .lines{position:absolute;inset:0;background-image:repeating-linear-gradient(45deg, rgba(245,241,232,0.018) 0 2px, transparent 2px 14px);pointer-events:none}
+  .head{position:absolute;top:5.5vmin;left:5.5vmin;right:5.5vmin;display:flex;justify-content:space-between;align-items:center;color:rgba(245,241,232,0.85);font-size:1.3vmin;letter-spacing:0.3em;text-transform:uppercase;font-weight:500}
+  .head .l{display:inline-flex;align-items:center;gap:1.4vmin}
+  .head .l span{width:3.6vmin;height:1px;background:var(--rust-soft)}
+  .head .r{color:rgba(245,241,232,0.55)}
+  .title-row{position:absolute;top:11vmin;left:5.5vmin;right:5.5vmin;display:flex;justify-content:space-between;align-items:flex-end}
+  .title-row h2{font-family:var(--fd);font-weight:400;font-size:8vmin;line-height:0.95;letter-spacing:-0.035em;color:var(--bg)}
+  .title-row h2 .dot{color:var(--rust-soft)}
+  .title-row .md{font-family:var(--fd);font-weight:400;font-size:5vmin;color:rgba(245,241,232,0.25);letter-spacing:0.02em;line-height:1}
+  /* divider */
+  .div{position:absolute;left:5.5vmin;right:5.5vmin;top:23vmin;height:1px;background:rgba(245,241,232,0.18)}
+  /* grid */
+  .grid{position:absolute;left:5.5vmin;right:5.5vmin;top:25vmin;bottom:11vmin;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;column-gap:0;row-gap:0;border-top:0;background:rgba(245,241,232,0.18);gap:1px}
+  .cell{background:var(--evergreen);padding:4.5vmin 4.5vmin 4.5vmin 4.5vmin;display:flex;flex-direction:column;justify-content:space-between;position:relative}
+  .cell .top{display:flex;align-items:flex-start;justify-content:space-between}
+  .cell .num{font-family:var(--fd);font-weight:400;font-size:1.6vmin;letter-spacing:0.32em;color:var(--rust-soft);text-transform:uppercase}
+  .cell .ring{width:5vmin;height:5vmin;border-radius:50%;border:1px solid rgba(245,241,232,0.35);display:flex;align-items:center;justify-content:center;color:rgba(245,241,232,0.8);font-family:var(--fd);font-size:2.2vmin;font-weight:400;letter-spacing:-0.01em}
+  .cell h3{margin-top:auto;font-family:var(--fd);font-weight:400;font-size:4vmin;line-height:1.05;letter-spacing:-0.018em;color:var(--bg)}
+  .cell p{margin-top:2vmin;font-size:1.9vmin;line-height:1.55;color:rgba(245,241,232,0.9);font-weight:300;max-width:92%}
+  /* bottom footer */
+  .foot{position:absolute;left:5.5vmin;right:5.5vmin;bottom:5vmin;display:flex;justify-content:space-between;align-items:center;color:rgba(245,241,232,0.55);font-size:1.15vmin;letter-spacing:0.3em;text-transform:uppercase}
+  .foot .ev{color:var(--rust-soft)}
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="lines"></div>
+    <div class="head">
+      <span class="l"><span></span>Four Guiding Principles</span>
+      <span class="r">Vol. I · 2026</span>
+    </div>
+    <div class="title-row">
+      <h2>How Marcus<br/>will serve<span class="dot">.</span></h2>
+      <span class="md">MD</span>
+    </div>
+    <div class="div"></div>
+    <div class="grid">
+      <div class="cell">
+        <div class="top"><span class="num">Principle I</span><span class="ring">I</span></div>
+        <div>
+          <h3>Lorem ipsum.</h3>
+          <p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim.</p>
+        </div>
+      </div>
+      <div class="cell">
+        <div class="top"><span class="num">Principle II</span><span class="ring">II</span></div>
+        <div>
+          <h3>Consectetur.</h3>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.</p>
+        </div>
+      </div>
+      <div class="cell">
+        <div class="top"><span class="num">Principle III</span><span class="ring">III</span></div>
+        <div>
+          <h3>Adipiscing elit.</h3>
+          <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit.</p>
+        </div>
+      </div>
+      <div class="cell">
+        <div class="top"><span class="num">Principle IV</span><span class="ring">IV</span></div>
+        <div>
+          <h3>Tempor incidunt.</h3>
+          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit consequatur.</p>
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <span>Davis<span class="ev">.</span> for Idaho</span>
+      <span>Fourth Judicial District</span>
+    </div>
+  </div>
+</body>
+</html>

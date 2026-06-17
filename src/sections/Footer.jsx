@@ -9,6 +9,7 @@ const CAMPAIGN_LINKS = [
   { label: "About Marcus", href: "/about" },
   { label: "Events", href: "/events" },
   { label: "News", href: "/news" },
+  { label: "Social Media Posts", href: "/social-media-posts" },
   { label: "Volunteer", href: "/volunteer" },
   { label: "Donate", href: "/donate" },
   { label: "Ask Davis", href: "/ask" },
